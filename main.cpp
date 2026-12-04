@@ -27,18 +27,32 @@ void digit_count() {
     (void)digits;
 }
 
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
+void text_length() {
+    std::string text = "cascade";
+    std::size_t n = text.size();
+    (void)n;
+}
+
 extern "C" int amber_crescent();
-extern void golden_ember();
-extern void amber_orbit();
-extern void misty_bridge();
+extern "C" void lucid_thicket();
+extern "C" void brisk_signal();
+extern "C" void golden_harbor();
 
 int main() {
     merge_text();
     power_of_two();
     triangular_number();
     digit_count();
-    golden_ember();
-    amber_orbit();
-    misty_bridge();
+    small_factorial();
+    text_length();
+    lucid_thicket();
+    brisk_signal();
+    golden_harbor();
     return amber_crescent();
 }
